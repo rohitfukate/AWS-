@@ -1,0 +1,30 @@
+Subject: Full-Stack Demo Submission – Inventory Management System (AWS Deployed)
+
+Dear Hiring Team,
+
+Please find below my full-stack demo submission.
+
+GitHub Repository:
+https://github.com/rohitfukate/inventory-management-system
+
+Frontend (Live UI):
+https://inventory-frontend.vercel.app
+
+Backend (AWS Deployment):
+http://<EC2_PUBLIC_IP>/api/
+
+Cloud Deployment Details:
+- Backend deployed on AWS EC2 using Django, Gunicorn, and Nginx
+- PostgreSQL hosted on AWS RDS
+- Frontend deployed on Vercel
+
+The application supports full CRUD operations, a live dashboard/report, and third-party API integration.
+A screen recording demonstrating end-to-end functionality is included.
+
+Screen Recording:
+https://drive.google.com/file/d/YOUR_LINK/view
+
+Thank you for reviewing my submission.
+
+Best regards,
+Rohit Fukate
